@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ThriftVault — Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="nav-brand">ThriftVault</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cart.html" class="active">
+        Cart (<span id="cart-count">0</span>)
+      </a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </nav>
+
+  
+  <main class="cart-page">
+    <h2 class="page-title">Your Cart</h2>
+
+    
+    <div id="cart-items-container"></div>
+
+    
+    <div id="empty-cart" class="empty-cart hidden">
+      <p>Your cart is empty.</p>
+      <a href="index.html" class="btn-primary">Browse Products</a>
+    </div>
+
+    
+    <div id="cart-summary" class="cart-summary hidden">
+      <div class="summary-row">
+        <span>Subtotal:</span>
+        <span id="subtotal">UGX 0.00</span>
+      </div>
+      <div class="summary-row">
+        <span>Tax (10%):</span>
+        <span id="tax">UGX 0.00</span>
+      </div>
+      <div class="summary-row total-row">
+        <span>Total:</span>
+        <span id="grand-total">UGX 0.00</span>
+      </div>
+      <a href="checkout.html" class="btn-primary checkout-btn">Proceed to Checkout</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ThriftVault. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

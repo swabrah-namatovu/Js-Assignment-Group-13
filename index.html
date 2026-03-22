@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ThriftVault — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  
+  <nav class="navbar">
+    <div class="nav-brand">ThriftVault</div>
+    <div class="nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="cart.html">
+        Cart (<span id="cart-count">0</span>)
+      </a>
+      <a href="checkout.html">Checkout</a>
+    </div>
+  </nav>
+
+  
+  <header class="hero">
+    <h1>Find What You Love</h1>
+    <p>Quality products, unbeatable prices.</p>
+  </header>
+
+  
+  <section class="controls">
+    <input
+      type="text"
+      id="search-input"
+      placeholder="Search products..."
+      class="search-bar"
+    />
+  </section>
+
+  <section>
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Electronics">Electronics</button>
+      <button class="filter-btn" data-category="Fashion">Fashion</button>
+      <button class="filter-btn" data-category="Books">Books</button>
+      <button class="filter-btn" data-category="Home">Home</button>
+    </div>
+  </section>
+
+  
+  <main>
+    <div id="product-grid" class="product-grid">
+      
+    </div>
+    <p id="no-results" class="no-results hidden">No products match your search.</p>
+  </main>
+
+  
+  <div id="toast" class="toast hidden">Item added to cart!</div>
+
+  <footer class="footer">
+    <p>&copy; 2026 ThriftVault. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ThriftVault — Checkout</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">ThriftVault</div>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="cart.html">
+        Cart (<span id="cart-count">0</span>)
+      </a>
+      <a href="checkout.html" class="active">Checkout</a>
+    </div>
+  </nav>
+
+  <main class="checkout-page">
+    <h2 class="page-title">Checkout</h2>
+
+    <div class="checkout-layout">
+
+    
+      <aside class="order-summary">
+        <h3>Order Summary</h3>
+        <div id="checkout-items"></div>
+        <div class="summary-row">
+          <span>Subtotal:</span>
+          <span id="co-subtotal">Ugx0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Tax (10%):</span>
+          <span id="co-tax">Ugx0.00</span>
+        </div>
+        <div class="summary-row total-row">
+          <span>Total:</span>
+          <span id="co-total">Ugx0.00</span>
+        </div>
+      </aside>
+
+      
+      <section class="checkout-form-section">
+        <h3>Delivery Details</h3>
+
+        <div id="checkout-error" class="form-error hidden"></div>
+        <div id="checkout-success" class="form-success hidden">
+          ✅ Order placed successfully! Thank you for shopping with us.
+        </div>
+
+        
+        <div class="checkout-form" id="checkout-form">
+
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g. John Doe" />
+            <span class="field-error" id="name-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="text" id="email" placeholder="e.g. john@example.com" />
+            <span class="field-error" id="email-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="text" id="phone" placeholder="e.g. +256700123456" />
+            <span class="field-error" id="phone-error"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Delivery Address</label>
+            <textarea id="address" rows="3" placeholder="e.g. Plot 45, Kampala Road, Kampala"></textarea>
+            <span class="field-error" id="address-error"></span>
+          </div>
+
+          <button class="btn-primary place-order-btn" id="place-order-btn">
+            Place Order
+          </button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 ThriftVault. All rights reserved.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
